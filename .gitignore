@@ -1,0 +1,17 @@
+*.o
+*.exe
+*.dll
+*.a
+Makefile.win
+*.layout
+*.dev
+.vs/
+x64/
+Debug/
+Release/
+build/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.user
