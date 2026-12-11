@@ -22,7 +22,7 @@ The video window shows the finger count and gesture, a second window shows the m
 
 ## Build
 Needs OpenCV 4 and a C++ compiler. I built it in Visual Studio on Windows (x64, linked against the OpenCV libs).
-There is also a `CMakeLists.txt`, but I haven't tested it:
+It can also be built with CMake (`CMakeLists.txt`):
 
 ```
 mkdir build
