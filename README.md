@@ -1,8 +1,9 @@
 # Hand Gesture Recognition (C++ / OpenCV)
 
 A program that opens the webcam, finds your hand using skin colour, counts the fingers held up and then
-guesses a gesture. I started it as a simple finger counter and later turned it into my 5th semester
-Object Oriented Programming project (see the commit history for both versions).
+guesses a gesture. It started as a simple finger counter and was later turned into our 5th semester
+Object Oriented Programming lab project, done as a group of two (see the commit history for both versions).
+The project report is in [`docs/oop-project-report.pdf`](docs/oop-project-report.pdf).
 
 ## How it works
 1. Grab a frame from the webcam, flip it like a mirror and convert to HSV
